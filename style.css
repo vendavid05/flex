@@ -1,0 +1,39 @@
+*{box-sizing: border-box;}
+
+main,header, nav , article,footer,aside{
+    border:1px solid gray;
+    padding: 10px;
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+header, nav , footer{
+    flex:0 0 100%;
+}
+
+article{
+    flex:1 0 40%
+}
+aside{
+    flex:1 0 40%
+}
+
+article{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+article div{
+    flex:0 0 33%;
+}
